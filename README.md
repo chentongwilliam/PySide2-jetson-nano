@@ -1,3 +1,5 @@
+
+
 # PySide2-5.9-jetson-nano (easy way but old version)
 
 see [PySide2InstallForJetson](https://github.com/hiroyuki-s1/PySide2InstallForJetson)
@@ -71,7 +73,7 @@ git checkout 5.15.3
 Finally, to install PySide2:
 
 ```bash
-sudo python3 setup.py install --qmake=/usr/local/Qt-5.15.2/bin/qmake
+sudo python3 setup.py install --qmake=/usr/local/Qt-5.15.3/bin/qmake
 ```
 
 copy fonts
@@ -80,4 +82,3 @@ sudo mkdir /usr/local/Qt-5.15.3/lib/fonts
 sudo chmod 777 /usr/local/Qt-5.15.3/lib/fonts
 ```
 then copy all fonts you like (for example all fonts in /usr/share/fonts/truetype/ubuntu/) to /usr/local/Qt-5.15.3/lib/fonts
-
